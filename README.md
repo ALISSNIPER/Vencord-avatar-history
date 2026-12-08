@@ -1,5 +1,3 @@
-# avatar-history
-بس حجم الصورة البلوكن عبارة عن اذا شخص غير صورتة تكدر في هذة البلوكن تشوف شوكت غير الصورة و شنو الصورة الي كانت و تقدر تحفض الصورة بس حجم الصورة 128x128p
 # AvatarHistory (Vencord user plugin)
 
 Records profile picture (avatar) changes. Shows per-user history of **old picture → new picture** with date and time. Includes a history icon next to a user's name, an organized table, full-size viewing, saving at original quality, a per-user limit of 100 changes, clearing history, and a profile context-menu entry.

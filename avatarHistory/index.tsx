@@ -398,17 +398,9 @@ const GITHUB_URL = "https://github.com/ALISSNIPER/Vencord-avatar-history";
 
 const SettingsAbout = ErrorBoundary.wrap(function SettingsAbout() {
     return (
-        <Flex flexDirection="column" gap="0.5em" style={{ marginTop: "0.5em" }}>
-            <Flex alignItems="center" gap="0.6em">
-                <a href={GITHUB_URL} target="_blank" rel="noreferrer" aria-label="GitHub" title="GitHub">
-                    <GithubIcon height={24} width={24} />
-                </a>
-                <a href={GITHUB_URL} target="_blank" rel="noreferrer">
-                    GitHub: ALISSNIPER/Vencord-avatar-history
-                </a>
-            </Flex>
-            <a href={GITHUB_URL} target="_blank" rel="noreferrer">
-                Download / install instructions
+        <Flex alignItems="center" gap="0.6em" style={{ marginTop: "0.5em" }}>
+            <a href={GITHUB_URL} target="_blank" rel="noreferrer" aria-label="GitHub" title="GitHub">
+                <GithubIcon height={24} width={24} />
             </a>
         </Flex>
     );

@@ -394,7 +394,7 @@ const settings = definePluginSettings({
     }
 });
 
-const GITHUB_URL = "https://github.com/ALISSNIPER/avatar-history";
+const GITHUB_URL = "https://github.com/ALISSNIPER/Vencord-avatar-history";
 
 const SettingsAbout = ErrorBoundary.wrap(function SettingsAbout() {
     return (
@@ -404,7 +404,7 @@ const SettingsAbout = ErrorBoundary.wrap(function SettingsAbout() {
                     <GithubIcon height={24} width={24} />
                 </a>
                 <a href={GITHUB_URL} target="_blank" rel="noreferrer">
-                    GitHub: ALISSNIPER/avatar-history
+                    GitHub: ALISSNIPER/Vencord-avatar-history
                 </a>
             </Flex>
             <a href={GITHUB_URL} target="_blank" rel="noreferrer">

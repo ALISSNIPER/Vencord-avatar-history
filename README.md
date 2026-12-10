@@ -35,11 +35,11 @@ pnpm build
 
 ## Download
 
-Download this folder (`avatarHistory`) from `ALISSNIPER/avatar-history`, or download `index.tsx`, rename it `index.tsx`, and place it at `src/userplugins/avatarHistory/index.tsx`. 
+Download this folder (`avatarHistory`) from `ALISSNIPER/Vencord-avatar-history`, or download `index.tsx`, rename it `index.tsx`, and place it at `src/userplugins/avatarHistory/index.tsx`. 
 
 ## Notes
 
 - Only events your Discord client receives are recorded. 
 - An old picture can be shown if it is still served or was cached before replacement. 
 - No higher resolution than the original Discord image. 
-- Source repo `ALISSNIPER/avatar-history`. 
+- Source repo `ALISSNIPER/Vencord-avatar-history`. 

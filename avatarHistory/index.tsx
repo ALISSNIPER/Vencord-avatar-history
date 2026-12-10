@@ -10,6 +10,7 @@ import { definePluginSettings } from "@api/Settings";
 import { Button } from "@components/Button";
 import ErrorBoundary from "@components/ErrorBoundary";
 import { Flex } from "@components/Flex";
+import { GithubIcon } from "@components/Icons";
 import { Text } from "@components/Text";
 import { openUserProfile } from "@utils/discord";
 import definePlugin, { IconComponent, OptionType } from "@utils/types";
@@ -393,6 +394,26 @@ const settings = definePluginSettings({
     }
 });
 
+const GITHUB_URL = "https://github.com/ALISSNIPER/avatar-history";
+
+const SettingsAbout = ErrorBoundary.wrap(function SettingsAbout() {
+    return (
+        <Flex flexDirection="column" gap="0.5em" style={{ marginTop: "0.5em" }}>
+            <Flex alignItems="center" gap="0.6em">
+                <a href={GITHUB_URL} target="_blank" rel="noreferrer" aria-label="GitHub" title="GitHub">
+                    <GithubIcon height={24} width={24} />
+                </a>
+                <a href={GITHUB_URL} target="_blank" rel="noreferrer">
+                    GitHub: ALISSNIPER/avatar-history
+                </a>
+            </Flex>
+            <a href={GITHUB_URL} target="_blank" rel="noreferrer">
+                Download / install instructions
+            </a>
+        </Flex>
+    );
+}, { noop: false });
+
 const profileMenuPatch: NavContextMenuPatchCallback = (children, props: any) => {
     try {
         const userId = props?.user?.id;
@@ -417,6 +438,7 @@ export default definePlugin({
     description: "يسجّل تغييرات الصور الشخصية (أفاتار) ويعرض صورة قبل التغيير وبعد التغيير — بدون إشعارات",
     authors: [{ name: "ALI SSNIPER", id: 479524965733892119n }],
     settings,
+    settingsAboutComponent: SettingsAbout,
     contextMenus: {
         "user-profile-overflow-menu": profileMenuPatch
     },
